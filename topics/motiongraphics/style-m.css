@@ -1,0 +1,94 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+header h1{
+    padding-left: 87px;
+    font-size: 30px;
+}
+.menu-container nav ul{
+    padding-right: 88px;
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.menu-container nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+.menu-container nav ul li a:hover{
+    color: rgb(255, 77, 0);
+}
+main{
+    padding-top: 40px;
+    padding-left: 88px;
+    padding-right: 88px;
+}
+.line img{
+    width: 100%;
+    height: auto;
+    padding-top: 60px;
+}
+.page- img,
+.page-- img,
+.page--- img,
+.page---- img{
+    max-width: 300px;
+    height: auto;
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+.page- video,
+.page-- video,
+.page--- video{
+    width: 100%;
+}
+.container{
+    display: flex;
+    gap: 33px;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+.container video{
+    width: 400px;
+    height: auto;
+}
+aside{
+    padding-top: 150px;
+}
+h2{
+    text-align: center;
+}
+.container2{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding: 50px 88px 200px;
+}
+.container2 img{
+    max-width: 200px;
+    height: auto;
+    box-shadow: 5px 7px 10px 0 rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+.container2 img:hover{
+    box-shadow: 0px 8px 16px 4px rgba(0,0,0, 0.3);
+    transform: scale(1.03);
+}
+footer{
+    background-color: #fff397;
+    text-align: center;
+    padding: 10px;
+    color: black
+}
